@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:padding="16dp">
+
+    <!-- TEXTOS PRINCIPALES -->
+    <TextView
+        android:id="@+id/texto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="¡Prueba tu suerte!"
+        android:textColor="#FFD700"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/dificultad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Dificultad: 100"
+        android:textColor="#A0A0A0"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/texto"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- COLUMNA 1 -->
+    <ImageView
+        android:id="@+id/imageView11"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="32dp"
+        android:src="@drawable/bar"
+        app:layout_constraintTop_toBottomOf="@id/dificultad"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/imageView12"
+        app:layout_constraintHorizontal_chainStyle="spread" />
+
+    <ImageView
+        android:id="@+id/imageView21"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="8dp"
+        android:background="#2E2E2E"
+        android:src="@drawable/cereza"
+        app:layout_constraintTop_toBottomOf="@id/imageView11"
+        app:layout_constraintStart_toStartOf="@id/imageView11"
+        app:layout_constraintEnd_toEndOf="@id/imageView11" />
+
+    <ImageView
+        android:id="@+id/imageView31"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="8dp"
+        android:src="@drawable/limon"
+        app:layout_constraintTop_toBottomOf="@id/imageView21"
+        app:layout_constraintStart_toStartOf="@id/imageView21"
+        app:layout_constraintEnd_toEndOf="@id/imageView21" />
+
+    <!-- COLUMNA 2 -->
+    <ImageView
+        android:id="@+id/imageView12"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/campanas"
+        app:layout_constraintTop_toTopOf="@id/imageView11"
+        app:layout_constraintStart_toEndOf="@id/imageView11"
+        app:layout_constraintEnd_toStartOf="@id/imageView13" />
+
+    <ImageView
+        android:id="@+id/imageView22"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="8dp"
+        android:background="#2E2E2E"
+        android:src="@drawable/naranja"
+        app:layout_constraintTop_toBottomOf="@id/imageView12"
+        app:layout_constraintStart_toStartOf="@id/imageView12"
+        app:layout_constraintEnd_toEndOf="@id/imageView12" />
+
+    <ImageView
+        android:id="@+id/imageView32"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="8dp"
+        android:src="@drawable/siete"
+        app:layout_constraintTop_toBottomOf="@id/imageView22"
+        app:layout_constraintStart_toStartOf="@id/imageView22"
+        app:layout_constraintEnd_toEndOf="@id/imageView22" />
+
+    <!-- COLUMNA 3 -->
+    <ImageView
+        android:id="@+id/imageView13"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/uvas"
+        app:layout_constraintTop_toTopOf="@id/imageView11"
+        app:layout_constraintStart_toEndOf="@id/imageView12"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView23"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="8dp"
+        android:background="#2E2E2E"
+        android:src="@drawable/bar"
+        app:layout_constraintTop_toBottomOf="@id/imageView13"
+        app:layout_constraintStart_toStartOf="@id/imageView13"
+        app:layout_constraintEnd_toEndOf="@id/imageView13" />
+
+    <ImageView
+        android:id="@+id/imageView33"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="8dp"
+        android:src="@drawable/campanas"
+        app:layout_constraintTop_toBottomOf="@id/imageView23"
+        app:layout_constraintStart_toStartOf="@id/imageView23"
+        app:layout_constraintEnd_toEndOf="@id/imageView23" />
+
+    <!-- BOTONES DE CONTROL DE RODILLOS (GIRAR / PARAR) -->
+    <Button
+        android:id="@+id/button1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="4dp"
+        android:backgroundTint="#CF6679"
+        android:text="Girar 1"
+        android:textColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/imageView32"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/button2"
+        app:layout_constraintHorizontal_chainStyle="spread" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        android:backgroundTint="#CF6679"
+        android:text="Girar 2"
+        android:textColor="#FFFFFF"
+        app:layout_constraintTop_toTopOf="@id/button1"
+        app:layout_constraintStart_toEndOf="@id/button1"
+        app:layout_constraintEnd_toStartOf="@id/button3" />
+
+    <Button
+        android:id="@+id/button3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:backgroundTint="#CF6679"
+        android:text="Girar 3"
+        android:textColor="#FFFFFF"
+        app:layout_constraintTop_toTopOf="@id/button1"
+        app:layout_constraintStart_toEndOf="@id/button2"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- BOTONES DE AJUSTE DE VELOCIDAD / DIFICULTAD -->
+    <Button
+        android:id="@+id/button4"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="4dp"
+        android:backgroundTint="#03DAC5"
+        android:text="RAPIDO (+)"
+        android:textColor="#000000"
+        app:layout_constraintTop_toBottomOf="@id/button2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/button5"
+        app:layout_constraintHorizontal_chainStyle="spread" />
+
+    <Button
+        android:id="@+id/button5"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        android:backgroundTint="#018786"
+        android:text="Reset"
+        android:textColor="#FFFFFF"
+        app:layout_constraintTop_toTopOf="@id/button4"
+        app:layout_constraintStart_toEndOf="@id/button4"
+        app:layout_constraintEnd_toStartOf="@id/button6" />
+
+    <Button
+        android:id="@+id/button6"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:backgroundTint="#03DAC5"
+        android:text="LENTO (-)"
+        android:textColor="#000000"
+        app:layout_constraintTop_toTopOf="@id/button4"
+        app:layout_constraintStart_toEndOf="@id/button5"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
