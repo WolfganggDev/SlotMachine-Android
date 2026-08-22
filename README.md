@@ -25,8 +25,8 @@ Aplicación nativa para Android inspirada en el clásico juego de tragamonedas, 
 
 ## 📱 Capturas / Demostración
 
-> *Próximamente: Captura de pantalla / GIF interactivo del juego en ejecución.*
 
+![Demostración de la App](Prueba.png)
 ---
 
 ## 🔧 Instalación y Ejecución
